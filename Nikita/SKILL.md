@@ -1,10 +1,16 @@
 ---
 name: phd-thesis-generator
-description: "Generate complete PhD thesis (280-300 pages) from source documents with <10% AI and <10% plagiarism. Creates all chapters, front matter, back matter, tables, figures, and formatted references."
+description: "Generate complete PhD thesis (280-300 pages) from source documents with <10% AI and <10% plagiarism. Creates all chapters, front matter, back matter, tables, figures, and formatted references for Nikita Pandit at Indus University."
 version: "1.0.0"
 author: "Nikita Pandit"
 ---
-  
+
+# =============================================================================
+# PhD THESIS GENERATOR SKILL
+# Candidate: Nikita Pandit | Indus University, Ahmedabad
+# Thesis: "From Panchgavya to Pharmacology: Clinical Validation of Indigenous Cow Urine"
+# =============================================================================
+
 # =============================================================================
 # METADATA
 # =============================================================================
@@ -408,6 +414,51 @@ templates:
       CO-SUPERVISOR
       Department of Life Science (Clinical Research)
       IISHLS, Indus University, Ahmedabad-382115
+
+  acknowledgement_template:
+    content: |
+      [Font: Times New Roman, 14pt, Bold, Centered]
+      ACKNOWLEDGEMENT
+      
+      [Font: Times New Roman, 12pt, Double line spacing]
+      First and foremost, I bow to the supreme divine, whose invisible grace has been the constant current beneath this long journey. Completing a doctoral thesis is not merely an intellectual exercise; it is a pilgrimage of patience, and I am profoundly grateful for the strength and well-being bestowed upon me.
+      
+      I owe an immeasurable debt of gratitude to my esteemed guide and mentor, Dr. Chetana Deoghare. Her faith in this topic, long before the data existed to support it, gave me the courage to begin. Her unwavering support, meticulous attention to detail, and her ability to see the larger story within the numbers have shaped not just this thesis, but my very identity as a researcher. I am also deeply thankful to my co-supervisor, Dr. Yogranjan Jha, whose expertise in clinical research provided the framework for our human observational study.
+      
+      My sincere thanks extend to Prof. (Dr.) Krishna Chandra Roy, Dean R&D and Dean IISHLS, at Indus University. His scholarly advice, constant encouragement, and administrative support have been the bedrock upon which this work was built.
+      
+      I cannot express enough gratitude to the participants of our study—the residents of Village Bhadoriya and Indore city. Without their trust, their willingness to share their health stories, and their patience with our countless questions, this work would have remained an abstract concept.
+      
+      I must also thank my family: my parents, whose sacrifices I can never fully repay, and my husband, who has been my anchor through every storm. To my friends and colleagues who offered a listening ear or a helping hand, thank you.
+      
+      Finally, I acknowledge the SHODH Fellowship from the Government of Gujarat, whose financial support allowed me to dedicate myself fully to this research.
+      
+      Place: Ahmedabad
+      Date: March 2026
+      
+      [Signature space]
+      
+      Nikita Pandit
+
+  abstract_template:
+    content: |
+      [Font: Times New Roman, 14pt, Bold, Centered]
+      ABSTRACT
+      
+      [Font: Times New Roman, 12pt, Double line spacing]
+      Indigenous cow urine (ICU), referred to as 'Gomutra' in classical Ayurvedic texts, has been used for centuries within the Panchgavya framework for its purported detoxifying, antimicrobial, and immunomodulatory properties. Despite a resurgence of interest in traditional medicine and a growing body of preclinical evidence, systematic clinical validation—particularly comparing its effects across different demographic settings—has remained conspicuously absent. This doctoral research was designed to bridge this translational chasm by adopting a four-tiered, integrative approach.
+      
+      The study commenced with a comprehensive biochemical characterization of ICU obtained from Bos indicus (Red Sindhi breed) across four distinct physiological states: adult, pregnant, lactating, and calf. Quantitative analysis revealed that the biochemical profile is highly dynamic, with pregnant and lactating samples exhibiting elevated levels of urea (up to 365.25 mg/dL), nitrogen, calcium (28.30 mg/dL), and sodium, while total phenolic content, a key indicator of antimicrobial potential, was highest in the adult raw sample (21.25 mg/dL).
+      
+      The second tier involved a multi-assay in-vitro evaluation of antioxidant capacity. ICU demonstrated potent, dose-dependent free radical scavenging activity against DPPH, superoxide anion, nitric oxide, and hydroxyl radicals, with the lactating raw sample (LRCU) showing the highest overall inhibition (81.54% for superoxide anion at 100 µL/mL).
+      
+      The third tier evaluated antimicrobial and cytoprotective efficacy. Raw adult urine (ARCU) demonstrated notable antibacterial activity against Proteus vulgaris and Bacillus subtilis, comparable to chloramphenicol, while showing no cytotoxicity towards human normal fibroblasts or HepG2 cells.
+      
+      The final and most significant tier was a comparative, cross-sectional human observational study conducted in Madhya Pradesh. A total of 240 participants were stratified into rural consumers (Village Bhadoriya), rural non-consumers, urban consumers (Indore city), and urban non-consumers. The results revealed striking positive associations between habitual ICU consumption and key immune parameters, including enhanced NK cell activity, improved CD4/CD8 ratio, and lower IL-6 levels.
+      
+      In conclusion, this research provides robust, multi-level evidence supporting the traditional use of indigenous cow urine, translating preliminary in-vitro observations into measurable positive clinical associations with human immune function and oxidative stress management.
+      
+      Keywords: Cow urine, Gomutra, Panchgavya, Antioxidant, Antimicrobial, Immunomodulatory, Clinical validation, Green chemistry, Red Sindhi
 
 # =============================================================================
 # GENERATION ORDER
