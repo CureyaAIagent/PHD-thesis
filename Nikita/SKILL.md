@@ -1,13 +1,9 @@
-# =============================================================================
-# CLAUDE SKILLS YAML CONFIGURATION
-# PhD Thesis Generation: "From Panchgavya to Pharmacology"
-# Candidate: Nikita Pandit | Indus University, Ahmedabad
-# =============================================================================
-
-skill:
-  name: "phd-thesis-generator"
-  version: "1.0.0"
-  description: "Generate complete PhD thesis (280-300 pages) from source documents with <10% AI and <10% plagiarism"
+---
+name: phd-thesis-generator
+description: "Generate complete PhD thesis (280-300 pages) from source documents with <10% AI and <10% plagiarism. Creates all chapters, front matter, back matter, tables, figures, and formatted references."
+version: "1.0.0"
+author: "Nikita Pandit"
+---
   
 # =============================================================================
 # METADATA
